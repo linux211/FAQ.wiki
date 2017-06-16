@@ -1,3 +1,8 @@
+报错信息如下：
+zabbix_agentd[20529]:canot create Semaphore:[28] No space left on device
+zabbix_agentd[20529]:unable to create mutex for log file
+
+
 
 Semaphore 不足导致zabbix agent启动失败原因
 
